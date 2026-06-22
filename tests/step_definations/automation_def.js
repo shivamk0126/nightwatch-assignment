@@ -70,7 +70,7 @@ Then('I validate all key link redirects and texts', async function () {
   
           const expected = expectedTexts[href];
           if (!expected) {
-            console.log(`⚠️ No expected text defined for ${href}`);
+            console.log(`⚠️ No \{href}`);
             skipped++;
             continue;
           }
